@@ -54,8 +54,7 @@ The package includes a cleanup target for removing the System V IPC resources us
 | `headers.h` | Shared buffer definition and System V semaphore helper functions |
 | `Makefile` | Builds the producer and consumer executables |
 
-
-The producer initializes the shared buffer, sets the user-selected buffer size, and produces items when an empty slot is available. The consumer waits for full slots, consumes items, and releases empty slots back to the producer. Both processes use the mutex semaphore before modifying the shared buffer state.
+The producer initializes the shared buffer, user specified buffer size and produces items when ever there is an empty slot. The consumer waits for full slots and consumes items and releases empty slots back to the producer. Both processes use the mutex semaphore before they modify the shared buffer state.
 
 ## Running the Project
 
@@ -103,4 +102,4 @@ make clean-ipc
 
 ## Limitations
 
-This is a course-level operating-systems synchronization project. It focuses on shared memory, semaphores, bounded-buffer coordination, and process cleanup rather than being a production IPC framework.
+This is a simple operating-systems synchronization project. It focuses on shared memory, semaphores, bounded-buffer coordination, and process cleanup.
