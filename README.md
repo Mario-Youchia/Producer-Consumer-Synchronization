@@ -1,6 +1,6 @@
 # Producer-Consumer Synchronization
 
-Producer-Consumer Synchronization is a C-based operating-systems project that implements the bounded-buffer producer-consumer problem using System V shared memory and semaphores. The project coordinates separate producer and consumer processes, protects the shared buffer with a mutex semaphore, and uses counting semaphores to track empty and full buffer slots.
+Producer-Consumer Synchronization is a C-based OS project implementing a bounded-buffer producer-consumer problem using System V shared memory and semaphores. The project synchronizes independent producer and consumer processes. The buffer is protected with a mutex semaphore. Counting semaphores keep track of empty and full slots in the buffer.
 
 ## Preview
 
@@ -26,12 +26,11 @@ The package includes a cleanup target for removing the System V IPC resources us
 
 ## Main Features
 
-* C implementation of the producer-consumer synchronization problem
 * Bounded shared buffer stored in System V shared memory
 * System V semaphore operations for synchronization
 * Mutex semaphore for critical-section protection
 * Empty/full counting semaphores for bounded-buffer coordination
-* Separate producer and consumer executables
+* Separate producer and consumer processes
 * Configurable production and consumption rates
 * Signal handling for detaching and cleaning IPC resources
 
